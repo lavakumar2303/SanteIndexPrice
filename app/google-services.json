@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "186827012718",
+    "firebase_url": "https://santepriceindex-17e89-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "santepriceindex-17e89",
+    "storage_bucket": "santepriceindex-17e89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186827012718:android:9957ec2cde531e6f7e847f",
+        "android_client_info": {
+          "package_name": "com.sante.priceindex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr7HwCQ4Cn0HUKUp3tTxFTdgbIjcm2fM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

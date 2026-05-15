@@ -1,0 +1,76 @@
+{
+  "commodities": {
+    "onion": {
+      "name": "Onion",
+      "mandiPricePerKg": 22.0,
+      "previousPrice": 18.0,
+      "unit": "kg"
+    },
+    "tomato": {
+      "name": "Tomato",
+      "mandiPricePerKg": 35.0,
+      "previousPrice": 40.0,
+      "unit": "kg"
+    },
+    "potato": {
+      "name": "Potato",
+      "mandiPricePerKg": 18.0,
+      "previousPrice": 18.0,
+      "unit": "kg"
+    },
+    "brinjal": {
+      "name": "Brinjal",
+      "mandiPricePerKg": 28.0,
+      "previousPrice": 25.0,
+      "unit": "kg"
+    },
+    "cabbage": {
+      "name": "Cabbage",
+      "mandiPricePerKg": 15.0,
+      "previousPrice": 16.0,
+      "unit": "kg"
+    },
+    "carrot": {
+      "name": "Carrot",
+      "mandiPricePerKg": 30.0,
+      "previousPrice": 32.0,
+      "unit": "kg"
+    },
+    "green_chilli": {
+      "name": "Green Chilli",
+      "mandiPricePerKg": 60.0,
+      "previousPrice": 45.0,
+      "unit": "kg"
+    },
+    "coriander": {
+      "name": "Coriander",
+      "mandiPricePerKg": 80.0,
+      "previousPrice": 80.0,
+      "unit": "kg"
+    },
+    "beans": {
+      "name": "Beans",
+      "mandiPricePerKg": 45.0,
+      "previousPrice": 42.0,
+      "unit": "kg"
+    },
+    "peas": {
+      "name": "Peas",
+      "mandiPricePerKg": 55.0,
+      "previousPrice": 60.0,
+      "unit": "kg"
+    },
+    "banana": {
+      "name": "Banana",
+      "mandiPricePerKg": 25.0,
+      "previousPrice": 22.0,
+      "unit": "kg"
+    },
+    "papaya": {
+      "name": "Papaya",
+      "mandiPricePerKg": 20.0,
+      "previousPrice": 20.0,
+      "unit": "kg"
+    }
+  }
+}

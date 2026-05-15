@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#1B5E20</color>
+    <color name="primary_dark">#003300</color>
+    <color name="primary_light">#4C8C4A</color>
+    <color name="accent">#FFD600</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Trend Indicators (FR-07) -->
+    <color name="trend_rising">#D32F2F</color>
+    <color name="trend_falling">#388E3C</color>
+    <color name="trend_stable">#F57C00</color>
+
+    <!-- Surfaces -->
+    <color name="card_background">#F5F5F5</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Price Board (NFR-04: 21:1 contrast) -->
+    <color name="board_background">#000000</color>
+    <color name="board_text">#FFD600</color>
+</resources>

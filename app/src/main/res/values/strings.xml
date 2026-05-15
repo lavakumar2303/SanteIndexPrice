@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sante Price Index</string>
+    <string name="title_home">Price Watch</string>
+    <string name="title_calculator">Profit Calculator</string>
+    <string name="title_trends">Price Trends</string>
+    <string name="title_profit">Profit Summary</string>
+    <string name="rrp_label">Recommended Retail Price</string>
+    <string name="offline_notice">Showing cached prices (offline mode)</string>
+    <string name="transport_hint">Transport Cost (₹)</string>
+    <string name="waste_label">Waste %</string>
+    <string name="margin_label">Profit Margin %</string>
+    <string name="show_board">Show Price Board</string>
+    <string name="calculate_profit">Calculate Profit</string>
+</resources>

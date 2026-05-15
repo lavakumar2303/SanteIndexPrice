@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_calculator.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_fragment_calculator.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_trend_down.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_trend_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_trend_stable.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_trend_stable.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_star_filled.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_star_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_fragment_trends.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_trends.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_item_commodity.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\item_commodity.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-58:/layout_activity_signup.xml.flat",
+        "source": "com.sante.priceindex.app-main-60:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_trend_up.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_trend_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_activity_price_board.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-merged_res-58:/layout_activity_login.xml.flat",
+        "source": "com.sante.priceindex.app-main-60:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_price_board.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_fragment_profit.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_profit.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_trends.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_trends.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_star_outline.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_star_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\layout_item_price_board.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\item_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-merged_res-58:\\drawable_ic_profit.xml.flat",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\drawable\\ic_profit.xml"
+    }
+]

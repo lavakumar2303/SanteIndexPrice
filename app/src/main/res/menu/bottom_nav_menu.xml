@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Prices" />
+
+    <item
+        android:id="@+id/navigation_calculator"
+        android:icon="@drawable/ic_calculator"
+        android:title="Calculator" />
+
+    <item
+        android:id="@+id/navigation_trends"
+        android:icon="@drawable/ic_trends"
+        android:title="Trends" />
+
+    <item
+        android:id="@+id/navigation_profit"
+        android:icon="@drawable/ic_profit"
+        android:title="Profit" />
+
+</menu>

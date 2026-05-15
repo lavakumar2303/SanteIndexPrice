@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Commodity Info Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/text_selected_commodity"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:text="Select a commodity from home"/>
+
+                <TextView
+                    android:id="@+id/text_mandi_base_price"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Transport Cost Inputs (FR-02) -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Transport Cost (INR)" android:textSize="16sp" android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="16dp">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Total trip cost (₹)"
+                android:layout_marginEnd="8dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edit_transport_total"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" android:textSize="16sp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:hint="Total kg bought"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edit_transport_kg"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" android:textSize="16sp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <TextView android:id="@+id/text_transport_per_kg"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="14sp" android:textColor="@color/text_secondary"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Waste % Slider (FR-04) -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Waste %" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/text_waste_value"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekbar_waste"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:max="50" android:progress="10"
+            android:layout_marginBottom="16dp" android:minHeight="48dp"/>
+
+        <!-- Margin % Slider (FR-04) -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="4dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Profit Margin %" android:textSize="16sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/text_margin_value"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+        </LinearLayout>
+        <SeekBar android:id="@+id/seekbar_margin"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:max="100" android:progress="20"
+            android:layout_marginBottom="24dp" android:minHeight="48dp"/>
+
+        <!-- RRP Result Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:gravity="center">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="RECOMMENDED RETAIL PRICE" android:textSize="12sp"
+                    android:textColor="#FFFFFF" android:letterSpacing="0.1"/>
+
+                <TextView android:id="@+id/text_rrp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="48sp" android:textStyle="bold" android:textColor="#FFFFFF"
+                    android:text="—"/>
+
+                <TextView android:id="@+id/text_net_profit"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="16sp" android:textColor="#CCFFFFFF"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Show Board Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_show_board"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Show Price Board"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+</ScrollView>

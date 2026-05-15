@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\fragment_profit.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_profit.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-57:/layout/activity_signup.xml",
+        "source": "com.sante.priceindex.app-main-60:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\activity_signup.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\fragment_calculator.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_calculator.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\item_commodity.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\item_commodity.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\item_price_board.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\item_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.sante.priceindex.app-mergeDebugResources-57:/layout/activity_login.xml",
+        "source": "com.sante.priceindex.app-main-60:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\activity_price_board.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\activity_price_board.xml"
+    },
+    {
+        "merged": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-mergeDebugResources-57:\\layout\\fragment_trends.xml",
+        "source": "C:\\Users\\LAVA KUMAR AV\\.gradle\\daemon\\8.0\\com.sante.priceindex.app-main-60:\\layout\\fragment_trends.xml"
+    }
+]
